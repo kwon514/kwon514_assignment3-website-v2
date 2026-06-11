@@ -1,0 +1,249 @@
+body,
+html {
+    height: 100%;
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 14pt;
+    color: white;
+}
+
+h2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+.custom-colour {
+    color: #e200fc;
+}
+
+.custom-background-colour {
+    background-color: #1e1a1a;
+}
+
+.flex-container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.align-right {
+    margin-left: auto;
+    margin-right: 0;
+}
+
+#navigation-bar {
+    height: 75px;
+}
+
+#site-header-logo {
+    margin: 0;
+    padding: 12px 10px;
+    height: inherit
+}
+
+#site-header-logo:hover {
+    opacity: 0.65;
+    transition-duration: 250ms;
+}
+
+#nav-links {
+    height: inherit;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14pt;
+    font-weight: bold;
+}
+
+.nav-bar-item {
+    padding: 25px 35px;
+    text-decoration: none;
+}
+
+.nav-bar-item:hover {
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+.nav-bar-item.active {
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+#signin-button {
+    padding: 9px 20px;
+    margin: 12.5px 30px;
+    border: 2px solid #e200fc;
+    border-radius: 5px;
+    font-weight: 800;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14pt;
+    text-transform: uppercase;
+    text-decoration: none;
+    height: 50px;
+}
+
+#signin-button:hover {
+    background-color: #e200fc;
+    color: #1e1a1a;
+    transition-duration: 500ms;
+}
+
+#signin-button.active {
+    transition-duration: 500ms;
+    text-decoration: underline;
+}
+
+.bgimg {
+    background-position: center;
+    background-size: cover;
+    background-image: url("header-image.jpeg");
+    min-height: 55%;
+}
+
+.bgimg::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 100%;
+    height: 100%;
+}
+
+#header-overlay {
+    width: 800px;
+    height: 250px;
+    margin: 0 auto;
+    right: 30px;
+    padding: 15px 35px;
+    border-radius: 10px;
+}
+
+#header-overlay a {
+    text-underline-offset: 5px;
+    font-weight: bold;
+}
+
+#header-overlay a:hover {
+    color: #ffffff;
+}
+
+.home-content {
+    width: 49.97%;
+    padding: 25px;
+}
+
+.content-image {
+    float: left;
+    margin: 0 25px 0 0;
+}
+
+.content-link {
+    text-underline-offset: 5px;
+}
+
+.content-link:hover {
+    color: #3366CC;
+}
+
+.vl {
+    width: 1px;
+    border-left: 1px solid #cecece;
+    height: 290px;
+    margin-top: 25px;
+}
+
+#project-gallery a {
+    text-decoration: none;
+}
+
+.project {
+    display: inline-block;
+}
+
+.project-image {
+    margin-right: 20px;
+}
+
+.project-image:hover {
+    opacity: 0.5;
+    transition-duration: 250ms;
+}
+
+#register-modal {
+    padding-top: 75px;
+}
+
+#x-button {
+    font-size: 20px;
+}
+
+#register-modal-content {
+    border-radius: 10px;
+    width: 700px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#register-form {
+    padding: 10px 20px 10px 20px;
+}
+
+#register-form h2 {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: uppercase;
+}
+
+#register-form h5 {
+    margin: 25px 0 0 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+#register-form p {
+    margin: 0 0 10px 0;
+    text-underline-offset: 3px;
+    font-size: 14px;
+}
+
+input[type=text],
+input[type=password],
+input[type=tel],
+input[type=email] {
+    width: 100%;
+    padding: 10px;
+    margin: 0;
+    display: inline-block;
+    border: none;
+    background: #f1f1f1;
+    font-size: 13px;
+}
+
+input[type=text],
+input[type=password],
+input[type=tel],
+input[type=email]:focus {
+    outline-color: #e200fc;
+    outline-width: 1px;
+}
+
+label {
+    font-size: 13px;
+}
+
+#submit-btn {
+    background-color: #e200fc;
+    color: white;
+    padding: 14px 20px;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    opacity: 0.8;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+#submit-btn:hover {
+    opacity: 1;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+    font-weight: bold;
+}
